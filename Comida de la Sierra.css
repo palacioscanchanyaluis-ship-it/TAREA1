@@ -1,0 +1,33 @@
+body {
+    background-color: white;
+    margin: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+}
+
+.image-container {
+    text-align: center;
+}
+
+.image-container img {
+    width: 400px;
+    height: auto;
+}
+
+.links {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.links a {
+    display: block;
+    margin: 5px;
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+}
